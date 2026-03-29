@@ -1,3 +1,5 @@
+# TP EDIs •	Familiarisation EDI, saisir, exécuter, déboguer et déployer du code
+
 # Boutique Diayma
 
 ## 1. Nom du projet et description
@@ -64,7 +66,6 @@ dotnet publish -c Release -r win-x64 --self-contained true
 ## 10. Lien drive pour l’exécutable
 - Dossier publié : `P2FixAnAppDotNetCode/bin/Release/netcoreapp2.0/win-x64/publish/`
 - Exécutable : `Diayma.exe`
-- Lien vers l’exécutable : `À compléter`
 
 ## 11. Optionnel
 - a) Ajout de la langue Wolof : `wo` ajouté aux cultures supportées et aux ressources de langue.
@@ -72,10 +73,8 @@ dotnet publish -c Release -r win-x64 --self-contained true
   1. `Add README answers and task summary`
   2. `Add VS Code launch and tasks configuration`
   3. `Add Wolof localization support and supported cultures`
-- c) Déposer le lien GitHub sur Google Classroom : `À compléter`
 
 ## Notes techniques
 - Le projet principal de la solution est `P2FixAnAppDotNetCode/Diayma.csproj`.
 - Le SDK requis est `2.1.202` pour `netcoreapp2.0`.
 - Les fichiers de débogage VS Code sont dans `.vscode/launch.json` et `.vscode/tasks.json`.
-- Le dépôt Git local contient des modifications prêtes à être commitées et poussées.
